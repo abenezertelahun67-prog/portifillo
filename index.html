@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abenezer Telahun | Portfolio</title>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <a href="#home" class="logo">Abenezer<span class="dot">.</span></a>
+
+    <nav class="nav-pill">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About Me</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact Me</a>
+    </nav>
+
+    <a href="#contact" class="btn-resume" id="resumeBtn">Download Résumé</a>
+  </header>
+
+  <!-- Hero Section (Matches Screenshot) -->
+  <main id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Personal 
+        <span class="selection-box">
+          portifilo,
+          <span class="handle top-left"></span>
+          <span class="handle top-right"></span>
+          <span class="handle bottom-left"></span>
+          <span class="handle bottom-right"></span>
+        </span>
+        <span class="avatar-badge">👨🏾‍💻</span>
+        <br />
+        building modern websites and learning 
+        <span class="highlight-word">code.</span>
+        <span class="avatar-badge">🚀</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Hi, I'm <strong>Abenezer Telahun</strong>, a Grade 11 student Personal about crafting clean, interactive web experiences using HTML, CSS, and JavaScript.
+      </p>
+
+      <a href="#contact" class="btn-primary">
+        Connect With Me <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <!-- Bottom Social Links -->
+    <div class="social-links">
+      <a href="https://github.com" target="_blank" rel="noopener">
+        <span class="diag-arrow">↗</span> GITHUB
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <span class="diag-arrow">↗</span> LINKEDIN
+      </a>
+      <a href="https://twitter.com" target="_blank" rel="noopener">
+        <span class="diag-arrow">↗</span> TWITTER
+      </a>
+    </div>
+  </main>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-text">
+      I am a high school student in Grade 11 focused on front-end web development. Right now, I am sharpening my skills in responsive layouts, modern CSS styling, and interactive JavaScript logic to turn ideas into real websites.
+    </p>
+    <div class="skills-grid">
+      <span class="skill-tag">HTML5</span>
+      <span class="skill-tag">CSS</span>
+      <span class="skill-tag">JavaScript </span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Personal Portfolio</h3>
+        <p>A dark-themed responsive portfolio built from scratch using HTML, CSS, and vanilla JavaScript.</p>
+        <span class="card-tag">HTML • CSS • JS</span>
+      </div>
+      <div class="project-card">
+        <h3>Interactive Calculator</h3>
+        <p>A clean browser calculator supporting keyboard input and basic arithmetic operations.</p>
+        <span class="card-tag">JavaScript</span>
+      </div>
+      <div class="project-card">
+        <h3>Student Task Tracker</h3>
+        <p>A to-do list web app to organize Grade 11 homework and coding practice sessions.</p>
+        <span class="card-tag">HTML • CSS • JS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+    <p class="section-text">Want to collaborate on a coding project or say hello? Send me a message below.</p>
+    <form id="contactForm" class="contact-form">
+      <input type="text" id="senderName" placeholder="Your Name" required />
+      <input type="email" id="senderEmail" placeholder="Your Email" required />
+      <textarea id="senderMessage" rows="4" placeholder="Your Message..." required></textarea>
+      <button type="submit" class="btn-primary">Send Message →</button>
+    </form>
+    <p id="formFeedback" class="feedback-msg"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
